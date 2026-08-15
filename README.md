@@ -1,4 +1,4 @@
-# 🌍 ExploreSphere
+# ExploreSphere
 
 ExploreSphere is a full-stack web application that enables users to discover, explore, and share both camping destinations and heritage landmarks through interactive maps, reviews, and image galleries.
 
@@ -6,9 +6,9 @@ The platform combines outdoor adventure with cultural exploration by allowing us
 
 ---
 
-## ✨ Features
+## Features
 
-### 🏕️ Campgrounds Explorer
+### Campgrounds Explorer
 
 * Browse campgrounds on an interactive map
 * View campground details and images
@@ -17,7 +17,7 @@ The platform combines outdoor adventure with cultural exploration by allowing us
 * Add reviews and ratings
 * View campground locations using Mapbox
 
-### 🏛️ Heritage Explorer
+### Heritage Explorer
 
 Explore historical and cultural destinations categorized into:
 
@@ -34,7 +34,7 @@ Features:
 * Image galleries
 * User reviews and ratings
 
-### 👤 User System
+### User System
 
 * User Registration
 * Secure Login & Logout
@@ -42,14 +42,14 @@ Features:
 * Authorization and ownership protection
 * User profile dropdown
 
-### 🗺️ Maps & Geolocation
+### Maps & Geolocation
 
 * Mapbox integration
 * Cluster maps
 * Geocoding support
 * Location-based exploration
 
-### ☁️ Image Management
+### Image Management
 
 * Cloudinary integration
 * Multiple image uploads
@@ -57,7 +57,7 @@ Features:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 
@@ -88,7 +88,7 @@ Features:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 ExploreSphere/
@@ -150,7 +150,7 @@ ExploreSphere/
 
 ---
 
-## 🚀 Installation
+## Installation
 
 Clone the repository:
 
@@ -198,7 +198,7 @@ nodemon app.js
 
 ---
 
-## 🌟 Highlights
+## Highlights
 
 * Interactive campground discovery
 * Heritage landmark exploration
@@ -211,7 +211,7 @@ nodemon app.js
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 * User profile page
 * Search and filtering
@@ -222,7 +222,7 @@ nodemon app.js
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Rajeev Reddy**
 
